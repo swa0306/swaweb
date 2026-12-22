@@ -11,6 +11,7 @@ export function Footer({ name }: { name: string }) {
           <Link href="/hire" className="hover:text-white">Hire me</Link>
           <a href="/#projects" className="hover:text-white">Projects</a>
           <a href="/#contact" className="hover:text-white">Contact</a>
+          <Link href="/admin/login" className="hover:text-white">Owner login</Link>
         </nav>
       </div>
     </footer>

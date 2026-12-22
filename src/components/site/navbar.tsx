@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Lock, Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const links = [
@@ -66,6 +66,7 @@ export function Navbar({ name }: { name: string }) {
         </ul>
 
         <div className="flex items-center gap-2">
+          <Link href="/admin/login" aria-label="Owner login" title="Owner login" className="mr-2 hidden h-9 w-9 place-items-center rounded-full border border-white/15 text-white/70 transition hover:border-white/40 hover:text-white sm:grid"><Lock size={15} /></Link>
           <Link href="/hire" className="btn-primary btn-sm !px-5">Hire Me</Link>
           <button
             className="grid h-10 w-10 place-items-center rounded-full glass lg:hidden"

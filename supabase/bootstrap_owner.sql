@@ -10,8 +10,8 @@
 insert into public.profiles (id, role, full_name, headline, email, phone, whatsapp, linkedin_url, location)
 select id, 'owner', 'Swarup Sharad Patil',
        'AI & Software Developer | Android Developer | Aspiring Freelancer',
-       'patilswarup60@mail.com', '+91 9765745006', '919765745006',
+       'patilswarup60@gmail.com', '+91 9765745006', '919765745006',
        'https://www.linkedin.com/in/swarup-patil-468709314/', 'Maharashtra, India'
 from auth.users
-where email = 'REPLACE_WITH_YOUR_LOGIN_EMAIL'
+where email = 'patilswarup60@gmail.com'
 on conflict (id) do update set role = 'owner';
